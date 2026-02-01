@@ -1,0 +1,98 @@
+[
+    {
+        "id": "BTC_USD_20260201T210202",
+        "from_currency": "BTC",
+        "to_currency": "USD",
+        "rate": 77696.0,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "ETH_USD_20260201T210202",
+        "from_currency": "ETH",
+        "to_currency": "USD",
+        "rate": 2313.76,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "SOL_USD_20260201T210202",
+        "from_currency": "SOL",
+        "to_currency": "USD",
+        "rate": 102.14,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "EUR_USD_20260201T210202",
+        "from_currency": "EUR",
+        "to_currency": "USD",
+        "rate": 1.1894849530153444,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "ExchangeRate-API"
+    },
+    {
+        "id": "GBP_USD_20260201T210202",
+        "from_currency": "GBP",
+        "to_currency": "USD",
+        "rate": 1.372495196266813,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "ExchangeRate-API"
+    },
+    {
+        "id": "RUB_USD_20260201T210202",
+        "from_currency": "RUB",
+        "to_currency": "USD",
+        "rate": 0.01316556887764842,
+        "timestamp": "2026-02-01T21:02:02",
+        "source": "ExchangeRate-API"
+    },
+    {
+        "id": "BTC_USD_20260201T210436",
+        "from_currency": "BTC",
+        "to_currency": "USD",
+        "rate": 77899.0,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "ETH_USD_20260201T210436",
+        "from_currency": "ETH",
+        "to_currency": "USD",
+        "rate": 2333.19,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "SOL_USD_20260201T210436",
+        "from_currency": "SOL",
+        "to_currency": "USD",
+        "rate": 102.42,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "CoinGecko"
+    },
+    {
+        "id": "EUR_USD_20260201T210436",
+        "from_currency": "EUR",
+        "to_currency": "USD",
+        "rate": 1.1894849530153444,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "ExchangeRate-API"
+    },
+    {
+        "id": "GBP_USD_20260201T210436",
+        "from_currency": "GBP",
+        "to_currency": "USD",
+        "rate": 1.372495196266813,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "ExchangeRate-API"
+    },
+    {
+        "id": "RUB_USD_20260201T210436",
+        "from_currency": "RUB",
+        "to_currency": "USD",
+        "rate": 0.01316556887764842,
+        "timestamp": "2026-02-01T21:04:36",
+        "source": "ExchangeRate-API"
+    }
+]

@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "finalproject_evsikov_valery_M25_555"
+version = "0.1.0"
+description = "Console application currency wallet"
+authors = ["Evsikov Valery <Vevsickov@yandex.ru>"]
+
+readme = "README.md"
+packages = [
+    { include = "valutatrade_hub" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+prettytable = "^3.5"
+requests = "^2.31"
+python-dotenv = "^1.2.1"
+schedule = "^1.2.2"
+
+[tool.poetry.group.dev.dependencies]
+ruff = ">=0.13.2,<0.14.0"
+
+[tool.poetry.scripts]
+project = "main:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = ["venv", ".venv", "dist", "__pycache__"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.valutatrade]
+data_path = "data"
+rates_ttl_seconds = 300
+default_base_currency = "USD"
+log_path = "data/actions.log"
+parser_log_path = "data/parser.log"

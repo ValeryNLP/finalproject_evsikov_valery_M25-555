@@ -1,0 +1,5 @@
+2026-02-01 21:02:50 | actions | INFO | BUY user_id=1 currency=ETH amount=5.0 result=OK verbose=Покупка выполнена: 5.0000 ETHпо курсу 2313.76 USD/ETH - ETH: было 0.0000 → стало 5.0000 Стоимость покупки: 11,568.80 USD
+2026-02-01 21:03:14 | actions | INFO | BUY user_id=1 currency=SOL amount=100.0 result=OK verbose=Покупка выполнена: 100.0000 SOLпо курсу 102.14 USD/SOL - SOL: было 0.0000 → стало 100.0000 Стоимость покупки: 10,214.00 USD
+2026-02-01 21:03:30 | actions | INFO | BUY user_id=1 currency=EUR amount=2000.0 result=OK verbose=Покупка выполнена: 2000.0000 EURпо курсу 1.19 USD/EUR - EUR: было 0.0000 → стало 2000.0000 Стоимость покупки: 2,378.97 USD
+2026-02-01 21:04:01 | actions | INFO | SELL user_id=1 currency=SOL amount=50.0 result=OK verbose=Продажа выполнена: 50.0000 SOL по курсу 102.14 USD/SOL Изменения в портфеле: - SOL: было 100.00 → стало 50.00 Оценочная выручка: 5,107.00 USD
+2026-02-01 21:04:15 | actions | INFO | SELL user_id=1 currency=EUR amount=1000.0 result=OK verbose=Продажа выполнена: 1000.0000 EUR по курсу 1.19 USD/EUR Изменения в портфеле: - EUR: было 2000.00 → стало 1000.00 Оценочная выручка: 1,189.48 USD
