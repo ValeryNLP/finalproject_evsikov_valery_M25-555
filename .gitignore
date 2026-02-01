@@ -1,5 +1,6 @@
 __pycache__/
-*.py[codz]
+*.py[cod]
+*$py.class
 
 .Python
 build/
@@ -17,8 +18,9 @@ dist/
 env/
 venv/
 
-.idea
-.vscode
+.idea/
+.vscode/
 
 db_meta.json
-data/
+data/*
+!data/.gitkeep
